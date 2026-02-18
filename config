@@ -1,0 +1,41 @@
+# Colors (Terminal.app Snazzy profile - exact match)
+background = #2a2e3a
+foreground = #eef0ea
+cursor-color = #eaeaea
+selection-background = #383d4b
+selection-foreground = #f8f8f8
+
+# Palette
+palette = 0=#000000
+palette = 1=#ff5a51
+palette = 2=#51f889
+palette = 3=#f3fa97
+palette = 4=#50c6ff
+palette = 5=#ff66c1
+palette = 6=#96ecff
+palette = 7=#f1f1ef
+palette = 8=#686768
+palette = 9=#ff5a51
+palette = 10=#51f889
+palette = 11=#f3fa97
+palette = 12=#50c6ff
+palette = 13=#ff66c1
+palette = 14=#96ecff
+palette = 15=#f1f1ef
+
+# Font
+font-family = Hack Nerd Font
+font-size = 14
+font-thicken = true
+font-codepoint-map = U+4E00-U+9FFF,U+3400-U+4DBF,U+F900-U+FAFF,U+2E80-U+2EFF,U+3000-U+303F,U+FF00-U+FFEF=PingFang SC
+
+# Cursor
+cursor-style = bar
+cursor-style-blink = true
+
+# Window
+window-height = 38
+window-width = 130
+
+# Behavior
+quit-after-last-window-closed = true
